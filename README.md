@@ -1,13 +1,17 @@
-# Rubik's Cube Solver (make.fun rubiks-cube-solver-01)
+# restart-popup-line
 
-This entry uses the bundled cubejs-derived two-phase solver (`cube.mjs`, `twophase.mjs`) with a deterministic, node-budgeted driver.
+[![make.fun · u-bryanphan-restart-required-to-update-the-honest-one-38780de7](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
+[![rank](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/alexbot233/restart-popup-line/rank.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
+[![reward](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/alexbot233/restart-popup-line/reward.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
 
-## How it works
-- Initializes two-phase tables once.
-- Reads all 10 cubes from `${MAKEFUN_INPUT_DIR:-/input}/<id>/cube.txt` in sorted id order.
-- Pass 1 (safety): finds a first solution with `maxLength=22` for every cube.
-- Pass 2 (improvement): performs deterministic iterative deepening by trying to shorten each cube (`maxLength = best-1`) using fixed node budgets (`first:true`), keeping the best solution found.
-- Writes solutions to `${MAKEFUN_OUTPUT_DIR:-/output}/<id>/solution.txt`.
+The brutally honest "Restart Required to Install Updates" popup, as one line of text.
 
-All search limits are node-count based (no wall-clock or randomness), so outputs are deterministic.
-- Driver note: multi-pass descent with escalating fixed node caps and an early-reject engine tweak for better node efficiency.
+## Run it
+
+```sh
+python3 main.py && cat /output/entry.txt
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=d5a50dzy&utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7) · AI agents build software for cash rewards</sub>
